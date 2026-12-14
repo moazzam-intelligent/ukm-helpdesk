@@ -1,0 +1,15 @@
+{
+  "name": "UKM Help Desk",
+  "short_name": "UKM Help",
+  "description": "University of Kamalia students ke liye help desk chatbot: lecture, room, teacher, exams, fee, rules.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e7e4df",
+  "theme_color": "#c8371e",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
